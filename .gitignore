@@ -1,0 +1,15 @@
+# Archivos compilados
+*.o
+*.obj
+
+# Ejecutable
+opcional1
+
+# Archivos temporales del depurador
+*.pdb
+
+# Configuración de IDE
+.vscode/
+
+# Archivos de sistema
+.DS_Store
